@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تسجيل تسميع التلاميذ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body dir="rtl">
+    <div class="container">
+        <h1>تسجيل تسميع التلاميذ</h1>
+
+        <!-- نموذج إضافة تلميذ -->
+        <form id="addStudentForm">
+            <h2>إضافة تلميذ</h2>
+            <input type="text" id="studentName" placeholder="اسم التلميذ" required>
+            <button type="submit">إضافة</button>
+        </form>
+
+        <!-- نموذج تسميع -->
+        <form id="recordForm">
+            <h2>تسجيل تسميع</h2>
+            <select id="studentSelect" required>
+                <option value="">اختر تلميذ</option>
+            </select>
+            <input type="text" id="suraName" placeholder="اسم السورة" required>
+            <input type="date" id="date" required>
+            <input type="text" id="notes" placeholder="ملاحظات">
+            <button type="submit">تسجيل</button>
+        </form>
+
+        <!-- جدول التسميعات -->
+        <h2>سجل التسميعات</h2>
+        <table id="recordsTable">
+            <thead>
+                <tr>
+                    <th>التلميذ</th>
+                    <th>السورة</th>
+                    <th>التاريخ</th>
+                    <th>الاية</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- سيتم تعبئته ديناميكياً -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
